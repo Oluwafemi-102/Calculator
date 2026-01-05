@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CALCULATOR</title>
+  <script src="https://kit.fontawesome.com/adc6dbe308.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/jquery-3.7.1.js"></script>
+  <script src="js/scripts.js"></script>
+</head>
+
+<body>
+  <div id="calculator">
+    <div id="head">
+      <p>Calculator</p>
+      <div id="mini">
+        <div class="min ize">-</div>
+        <div class="min">&#9633;</div>
+        <div id="minX"></i>&times;</div>
+      </div>
+    </div>
+    <div id="head-sec">
+      <div id="standard">
+        <div class="min"><i class="fa-solid fa-bars"></i></div>
+        <p>Standard</p>
+      </div>
+      <div id="ref-icon"><i class="fa-solid fa-rotate-right"></i></div>
+    </div>
+    <div class="form-group inpu">
+      <input id="input" class="form-control display" type="text" readonly>
+      <div class="form-group all">
+        <div id="eqin">
+
+        </div>
+        <div id="eqinputs">
+          <div id="inputA" class="inpuall">
+            <p>A:</p>
+            <input class="eq" id="a" type="number">
+          </div>
+          <div id="inputB" class="inpuall">
+            <p>B:</p>
+            <input class="eq" id="b" type="number">
+          </div>
+          <div id="inputC" class="inpuall">
+            <p>C:</p>
+            <input class="eq" id="c" type="number">
+          </div>
+        </div>
+      </div>
+      <div class="flex">
+        <div class="blur-keys">
+          <p>MC</p>
+        </div>
+        <div class="blur-keys">
+          <p>MR</p>
+        </div>
+        <div class="mk">
+          <p>M+</p>
+        </div>
+        <div class="mk">
+          <p>M-</p>
+        </div>
+        <div class="mk">
+          <p>MS</p>
+        </div>
+        <div class="blur-keys">
+          <p>M</p>
+        </div>
+      </div>
+
+      <div id="keys">
+        <input type="button" value="%" class="ky operators" name="operator" id="percentage">
+        <input type="button" value="&radic;" class="ky special" id="square-root">
+        <input type="button" value="&sup2;" class="ky special" id="square">
+        <input type="button" value="1/x" class="ky special" id="divby-one">
+        <input type="button" value="CE" class="ky clear" class="clear">
+        <input type="button" value="C" class="ky clear" class="clear">
+        <input type="button" value="Del" class="ky delete">
+        <input type="button" value="/" class="ky operators" name="operator" id="division">
+        <input type="button" value="7" class="ky num" id="seven">
+        <input type="button" value="8" class="ky num" id="eight">
+        <input type="button" value="9" class="ky num" id="nine">
+        <input type="button" value="*" class="ky operators" name="operator" id="multiplication">
+        <input type="button" value="4" class="ky num" id="four">
+        <input type="button" value="5" class="ky num" id="five">
+        <input type="button" value="6" class="ky num" id="six">
+        <input type="button" value="-" class="ky minus" name="minus" id="subtraction">
+        <input type="button" value="1" class="ky num" id="one">
+        <input type="button" value="2" class="ky num" id="two">
+        <input type="button" value="3" class="ky num" id="three">
+        <input type="button" value="+" class="ky operators" name="operator" id="addition">
+        <input type="button" value="&plusmn;" class="ky special" id="plus-minus">
+        <input type="button" value="0" class="ky num" id="zero">
+        <input type="button" value="." class="ky operators" name="operator" id="decimal">
+        <input type="button" value="=" class="ky equalto" id="equal">
+      </div>
+
+      <div id="footer">
+        <p>Quadratic Equation {AF}</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
